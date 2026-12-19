@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Updates</title>
+    <item>
+      <title>Version 0.2.0</title>
+      <sparkle:version>200</sparkle:version>
+      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <pubDate>Sat, 19 Dec 2026 09:51:33 +0000</pubDate>
+      <description sparkle:format="markdown"><![CDATA[First public beta of Faruvo for macOS (Apple Silicon).
+
+- Faruvo takes the store screenshots of your Flutter app, and builds the store art, without adding anything to your project.
+- The app updates itself: it checks for a new version once a day and asks before it installs.
+- The beta needs a license. Paste yours in the app, or set `FARUVO_LICENSE` in your CI.
+- Install from the disk image: open it and drag Faruvo onto Applications. The command line is in `faruvo-macos-arm64.tar.gz`.
+- To join the beta, write to `beta@faruvo.app`.
+- Updates arrive inside the app: Faruvo › Check for Updates…]]></description>
+      <enclosure url="https://github.com/fabiano-barrtdev/faruvo-releases/releases/download/v0.2.0/Faruvo-macos-arm64.zip" length="17666398" type="application/octet-stream" sparkle:edSignature="8+fwWqi+MOprqrUDmtTmDfIt0HnPX4q3YUEGsakAJ3gWQGRIY9lZAEUIdWlO2FVLtEJYY7eiSGP27NREGIS2DQ=="/>
+    </item>
+  </channel>
+</rss>

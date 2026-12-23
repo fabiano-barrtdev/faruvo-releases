@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found | faruvo</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+  <script>
+    (() => {
+      let theme = null;
+      try { theme = localStorage.getItem('theme'); } catch {}
+      if (theme !== 'dark' && theme !== 'light') theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+  <main class="lost wrap">
+    <a class="logo" href="/"><img src="/assets/icon-small.svg" alt="" width="32" height="32">faruvo</a>
+    <div>
+      <h1>This page doesn't exist</h1>
+      <p class="muted">The address may have changed or been mistyped.</p>
+      <a class="btn btn-main" href="/">Go to the home page</a>
+    </div>
+    <div lang="pt-BR">
+      <h2>Esta página não existe</h2>
+      <p class="muted">O endereço pode ter mudado ou ter sido digitado errado.</p>
+      <a class="btn btn-plain" href="/pt/">Ir para a página inicial</a>
+    </div>
+  </main>
+</body>
+</html>

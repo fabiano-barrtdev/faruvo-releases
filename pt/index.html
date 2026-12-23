@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Screenshots para App Store e Google Play de apps Flutter | faruvo</title>
+  <meta name="description" content="Um app para Mac que transforma seu projeto Flutter em imagens para a App Store e o Google Play, em cada idioma e tamanho. Grátis durante o Beta.">
+  <link rel="canonical" href="https://faruvo.app/pt/">
+  <link rel="alternate" hreflang="en" href="https://faruvo.app/">
+  <link rel="alternate" hreflang="pt-BR" href="https://faruvo.app/pt/">
+  <link rel="alternate" hreflang="x-default" href="https://faruvo.app/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="faruvo">
+  <meta property="og:title" content="Screenshots para as lojas, direto do seu código Flutter">
+  <meta property="og:description" content="Um app para Mac que transforma seu projeto Flutter em imagens para a App Store e o Google Play, em cada idioma e tamanho. Grátis durante o Beta.">
+  <meta property="og:url" content="https://faruvo.app/pt/">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:image" content="https://faruvo.app/assets/og-pt.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Três celulares, do contorno tracejado à tela de app pronta">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#161B22">
+  <link rel="icon" href="../favicon.ico" sizes="32x32">
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+
+  <script>
+    // Before the first paint, so the page never flashes in the wrong theme.
+    (() => {
+      let theme = null;
+      try { theme = localStorage.getItem('theme'); } catch {}
+      if (theme !== 'dark' && theme !== 'light') theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
+  <link rel="preload" href="../assets/fonts/Geist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/site.js" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://faruvo.app/#website",
+      "name": "faruvo",
+      "url": "https://faruvo.app/",
+      "inLanguage": [
+        "en",
+        "pt-BR"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://faruvo.app/#app",
+      "name": "faruvo",
+      "description": "Um app para Mac que transforma seu projeto Flutter em imagens para a App Store e o Google Play, em cada idioma e tamanho. Grátis durante o Beta.",
+      "url": "https://faruvo.app/pt/",
+      "inLanguage": "pt-BR",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "macOS 26 or later",
+      "downloadUrl": "https://github.com/fabiano-barrtdev/faruvo-releases/releases/latest/download/Faruvo-macos-arm64.dmg",
+      "image": "https://faruvo.app/assets/icon-512.png",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Ir para o conteúdo</a>
+
+  <!-- Drawings used across the page: the sample app, its store images, and the draft phones of the icon. -->
+  <svg class="defs" aria-hidden="true"><defs>
+<symbol id="ghost" viewBox="0 0 304 624"><rect x="7" y="7" width="290" height="610" rx="50" fill="none" stroke="currentColor" stroke-width="5" stroke-dasharray="17 14" stroke-linecap="round"/></symbol>
+<symbol id="sketch" viewBox="0 0 304 624"><g fill="none" stroke="currentColor" stroke-linecap="round"><rect x="6" y="6" width="292" height="612" rx="50" stroke-width="5"/><g stroke-width="4"><path d="M120 40 H184 M36 180 H268 M36 114 H178 M36 148 H130"/><circle cx="49" cy="220" r="10"/><circle cx="49" cy="266" r="10"/><circle cx="49" cy="312" r="10"/><circle cx="49" cy="358" r="10"/><path d="M76 220 H172 M76 266 H142 M76 312 H188 M76 358 H124"/><rect x="36" y="402" width="232" height="172" rx="24"/></g></g></symbol>
+<symbol id="scr-en" viewBox="0 0 276 596"><rect width="276" height="596" rx="43" style="fill: var(--a-bg)"/><path d="M0 166 V43 Q0 0 43 0 H233 Q276 0 276 43 V166 Z" fill="#8250df"/><text x="24" y="106" font-size="27" font-weight="700" fill="#fff">My plants</text><text x="24" y="138" font-size="16" fill="#fff">2 of 4 watered today</text><circle cx="35" cy="206" r="11" fill="#8250df"/><path d="M29.5 206 l4 4 l7 -8" stroke="#fff" stroke-width="2.5" fill="none"/><text x="60" y="212" font-size="18" font-weight="500" style="fill: var(--a-tx)">Monstera</text><circle cx="35" cy="252" r="11" fill="#8250df"/><path d="M29.5 252 l4 4 l7 -8" stroke="#fff" stroke-width="2.5" fill="none"/><text x="60" y="258" font-size="18" font-weight="500" style="fill: var(--a-tx)">Basil</text><circle cx="35" cy="298" r="10" fill="none" stroke-width="2" style="stroke: var(--a-mu)"/><text x="60" y="304" font-size="18" font-weight="500" style="fill: var(--a-tx)">Fern</text><circle cx="35" cy="344" r="10" fill="none" stroke-width="2" style="stroke: var(--a-mu)"/><text x="60" y="350" font-size="18" font-weight="500" style="fill: var(--a-tx)">Cactus</text><rect x="22" y="388" width="232" height="172" rx="24" fill="#f2b66b"/><text x="44" y="428" font-size="19" font-weight="700" fill="#17121f">This week</text><circle cx="58" cy="466" r="14" fill="#17121f"/><circle cx="58" cy="510" r="14" fill="#fff"/><text x="84" y="472" font-size="17" fill="#17121f">Water, 4 plants</text><text x="84" y="516" font-size="17" fill="#17121f">Repot, 1 plant</text><rect x="1" y="1" width="274" height="594" rx="42" fill="none" stroke-width="2" style="stroke: var(--a-ln)"/></symbol>
+<symbol id="old-en" viewBox="0 0 276 596"><rect width="276" height="596" rx="43" style="fill: var(--a-bg)"/><text x="24" y="106" font-size="27" font-weight="700" style="fill: var(--a-tx)">My plants</text><text x="24" y="138" font-size="16" style="fill: var(--a-mu)">2 of 4 watered today</text><path d="M24 166 H252" stroke-width="2" style="stroke: var(--a-ln)"/><rect x="25" y="196" width="20" height="20" rx="4" fill="none" stroke-width="2" style="stroke: var(--a-mu)"/><text x="60" y="212" font-size="18" font-weight="500" style="fill: var(--a-tx)">Monstera</text><rect x="25" y="242" width="20" height="20" rx="4" fill="none" stroke-width="2" style="stroke: var(--a-mu)"/><text x="60" y="258" font-size="18" font-weight="500" style="fill: var(--a-tx)">Basil</text><rect x="25" y="288" width="20" height="20" rx="4" fill="none" stroke-width="2" style="stroke: var(--a-mu)"/><text x="60" y="304" font-size="18" font-weight="500" style="fill: var(--a-tx)">Fern</text><rect x="25" y="334" width="20" height="20" rx="4" fill="none" stroke-width="2" style="stroke: var(--a-mu)"/><text x="60" y="350" font-size="18" font-weight="500" style="fill: var(--a-tx)">Cactus</text><rect x="22" y="508" width="232" height="52" rx="26" style="fill: var(--a-tx)"/><text x="138" y="540" font-size="18" text-anchor="middle" style="fill: var(--a-bg)">Add plant</text><rect x="1" y="1" width="274" height="594" rx="42" fill="none" stroke-width="2" style="stroke: var(--a-ln)"/></symbol>
+<symbol id="phone-en" viewBox="0 0 304 624"><rect x="2" y="2" width="300" height="620" rx="54" fill="#17121f" stroke-width="2" style="stroke: var(--edge)"/><use href="#scr-en" x="14" y="14" width="276" height="596"/><rect x="114" y="30" width="76" height="22" rx="11" fill="#17121f"/></symbol>
+<symbol id="art-en" viewBox="0 0 276 596"><clipPath id="ac-en"><rect width="276" height="596" rx="40"/></clipPath><g clip-path="url(#ac-en)"><rect width="276" height="596" fill="#8250df"/><g font-size="24" font-weight="700" fill="#fff" text-anchor="middle"><text x="138" y="68">Never miss</text><text x="138" y="100">a watering day</text></g><use href="#phone-en" x="25" y="138" width="226" height="464"/></g></symbol>
+<symbol id="wide-en" viewBox="0 0 640 274"><clipPath id="wc-en"><rect width="640" height="274" rx="28"/></clipPath><g clip-path="url(#wc-en)"><rect width="640" height="274" fill="#5b2db8"/><use href="#phone-en" x="46" y="36" width="150" height="308"/><use href="#phone-en" x="444" y="36" width="150" height="308"/><g font-size="38" font-weight="700" fill="#fff" text-anchor="middle"><text x="320" y="130">Plants</text><text x="320" y="174">that thrive</text></g></g></symbol>
+<symbol id="scr-pt" viewBox="0 0 276 596"><rect width="276" height="596" rx="43" style="fill: var(--a-bg)"/><path d="M0 166 V43 Q0 0 43 0 H233 Q276 0 276 43 V166 Z" fill="#8250df"/><text x="24" y="106" font-size="27" font-weight="700" fill="#fff">Minhas plantas</text><text x="24" y="138" font-size="16" fill="#fff">2 de 4 regadas hoje</text><circle cx="35" cy="206" r="11" fill="#8250df"/><path d="M29.5 206 l4 4 l7 -8" stroke="#fff" stroke-width="2.5" fill="none"/><text x="60" y="212" font-size="18" font-weight="500" style="fill: var(--a-tx)">Jiboia</text><circle cx="35" cy="252" r="11" fill="#8250df"/><path d="M29.5 252 l4 4 l7 -8" stroke="#fff" stroke-width="2.5" fill="none"/><text x="60" y="258" font-size="18" font-weight="500" style="fill: var(--a-tx)">Manjericão</text><circle cx="35" cy="298" r="10" fill="none" stroke-width="2" style="stroke: var(--a-mu)"/><text x="60" y="304" font-size="18" font-weight="500" style="fill: var(--a-tx)">Samambaia</text><circle cx="35" cy="344" r="10" fill="none" stroke-width="2" style="stroke: var(--a-mu)"/><text x="60" y="350" font-size="18" font-weight="500" style="fill: var(--a-tx)">Cacto</text><rect x="22" y="388" width="232" height="172" rx="24" fill="#f2b66b"/><text x="44" y="428" font-size="19" font-weight="700" fill="#17121f">Nesta semana</text><circle cx="58" cy="466" r="14" fill="#17121f"/><circle cx="58" cy="510" r="14" fill="#fff"/><text x="84" y="472" font-size="17" fill="#17121f">Regar, 4 plantas</text><text x="84" y="516" font-size="17" fill="#17121f">Replantar, 1 planta</text><rect x="1" y="1" width="274" height="594" rx="42" fill="none" stroke-width="2" style="stroke: var(--a-ln)"/></symbol>
+<symbol id="old-pt" viewBox="0 0 276 596"><rect width="276" height="596" rx="43" style="fill: var(--a-bg)"/><text x="24" y="106" font-size="27" font-weight="700" style="fill: var(--a-tx)">Minhas plantas</text><text x="24" y="138" font-size="16" style="fill: var(--a-mu)">2 de 4 regadas hoje</text><path d="M24 166 H252" stroke-width="2" style="stroke: var(--a-ln)"/><rect x="25" y="196" width="20" height="20" rx="4" fill="none" stroke-width="2" style="stroke: var(--a-mu)"/><text x="60" y="212" font-size="18" font-weight="500" style="fill: var(--a-tx)">Jiboia</text><rect x="25" y="242" width="20" height="20" rx="4" fill="none" stroke-width="2" style="stroke: var(--a-mu)"/><text x="60" y="258" font-size="18" font-weight="500" style="fill: var(--a-tx)">Manjericão</text><rect x="25" y="288" width="20" height="20" rx="4" fill="none" stroke-width="2" style="stroke: var(--a-mu)"/><text x="60" y="304" font-size="18" font-weight="500" style="fill: var(--a-tx)">Samambaia</text><rect x="25" y="334" width="20" height="20" rx="4" fill="none" stroke-width="2" style="stroke: var(--a-mu)"/><text x="60" y="350" font-size="18" font-weight="500" style="fill: var(--a-tx)">Cacto</text><rect x="22" y="508" width="232" height="52" rx="26" style="fill: var(--a-tx)"/><text x="138" y="540" font-size="18" text-anchor="middle" style="fill: var(--a-bg)">Adicionar planta</text><rect x="1" y="1" width="274" height="594" rx="42" fill="none" stroke-width="2" style="stroke: var(--a-ln)"/></symbol>
+<symbol id="phone-pt" viewBox="0 0 304 624"><rect x="2" y="2" width="300" height="620" rx="54" fill="#17121f" stroke-width="2" style="stroke: var(--edge)"/><use href="#scr-pt" x="14" y="14" width="276" height="596"/><rect x="114" y="30" width="76" height="22" rx="11" fill="#17121f"/></symbol>
+<symbol id="art-pt" viewBox="0 0 276 596"><clipPath id="ac-pt"><rect width="276" height="596" rx="40"/></clipPath><g clip-path="url(#ac-pt)"><rect width="276" height="596" fill="#8250df"/><g font-size="24" font-weight="700" fill="#fff" text-anchor="middle"><text x="138" y="68">Toda planta</text><text x="138" y="100">regada no dia</text></g><use href="#phone-pt" x="25" y="138" width="226" height="464"/></g></symbol>
+<symbol id="wide-pt" viewBox="0 0 640 274"><clipPath id="wc-pt"><rect width="640" height="274" rx="28"/></clipPath><g clip-path="url(#wc-pt)"><rect width="640" height="274" fill="#5b2db8"/><use href="#phone-pt" x="46" y="36" width="150" height="308"/><use href="#phone-pt" x="444" y="36" width="150" height="308"/><g font-size="38" font-weight="700" fill="#fff" text-anchor="middle"><text x="320" y="130">Plantas</text><text x="320" y="174">em dia</text></g></g></symbol>
+  </defs></svg>
+
+  <header id="top">
+    <nav class="bar wrap" aria-label="Principal">
+      <a class="logo" href="./"><img src="../assets/icon-small.svg" alt="" width="32" height="32">faruvo</a>
+      <div class="bar-links">
+        <a href="#how">Como funciona</a>
+        <a href="#get">O que você recebe</a>
+        <a href="#questions">Perguntas</a>
+      </div>
+      <div class="lang" role="group" aria-label="Idioma">
+        <a href="../" hreflang="en" lang="en" aria-label="English">EN</a>
+        <a href="./" hreflang="pt-BR" lang="pt-BR" aria-label="Português" aria-current="page">PT</a>
+      </div>
+      <button type="button" class="theme" aria-label="Alternar entre claro e escuro" title="Alternar entre claro e escuro">
+        <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="7" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M9 2A7 7 0 0 1 9 16Z" fill="currentColor"/></svg>
+      </button>
+    </nav>
+
+    <div class="hero">
+      <div class="hero-in wrap">
+        <div class="hero-text">
+          <h1>Screenshots para as lojas, direto do seu código Flutter</h1>
+          <p class="hero-sub">Aponte o app para o seu projeto. Ele renderiza as telas que você escolher, em cada idioma e tamanho, e entrega as imagens prontas para a App Store e o Google Play.</p>
+          <div class="actions">
+            <a class="btn btn-main" href="mailto:beta@faruvo.app?subject=Acesso%20ao%20Beta%20do%20faruvo&amp;body=Meu%20app%20%28nome%20ou%20link%20da%20loja%29%3A%0AVers%C3%A3o%20do%20Flutter%3A%0ABackend%20%28Supabase%2C%20Firebase%2C%20API%20pr%C3%B3pria%2C%20nenhum%29%3A%0AIdiomas%20do%20app%3A%0AQuando%20gostaria%20de%20come%C3%A7ar%3A%0AResponder%20em%20%28portugu%C3%AAs%2C%20ingl%C3%AAs%2C%20espanhol%29%3A">Pedir acesso ao Beta</a>
+            <a class="btn btn-plain" href="https://github.com/fabiano-barrtdev/faruvo-releases/releases/latest/download/Faruvo-macos-arm64.dmg">Baixar para Mac</a>
+          </div>
+          <p class="hero-note">Grátis durante o Beta. O app precisa de uma licença para rodar, e você recebe a sua por e-mail. Para Macs com Apple Silicon.</p>
+        </div>
+        <div class="hero-art">
+          <svg viewBox="0 0 520 610" role="img" aria-label="Três celulares: um contorno tracejado, um rascunho em traço e uma tela de app pronta">
+            <use href="#ghost" x="270" y="2" width="246" height="505" opacity=".6"/>
+            <rect x="156" y="56" width="238" height="496" rx="42" style="fill: var(--h1)"/>
+            <use href="#sketch" x="152" y="52" width="246" height="505"/>
+            <use href="#phone-pt" x="30" y="102" width="246" height="505"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Demo of the desktop app. The markup below is its finished state; assets/site.js plays it. -->
+    <section class="demo wrap" aria-label="Demo">
+      <div class="win">
+        <div class="win-top" aria-hidden="true"><i></i><i></i><i></i><b>faruvo</b><span class="muted">/ plant_care</span></div>
+        <div class="win-in">
+          <div class="side">
+            <span class="side-title">Projetos</span>
+            <div class="proj on"><div><b>plant_care</b><span class="pill" data-pill>tudo feito</span></div><span class="path">~/dev/plant_care</span></div>
+            <div class="proj"><div><b>recipes</b><span class="pill">tudo feito</span></div><span class="path">~/dev/recipes</span></div>
+            <div class="proj"><div><b>workouts</b><span class="pill idle">nunca rodou</span></div><span class="path">~/dev/workouts</span></div>
+          </div>
+          <div class="pane">
+            <div class="pane-in">
+              <div class="pane-head">
+                <div><div class="pane-name">plant_care</div><span class="path">~/dev/plant_care</span></div>
+                <button type="button" class="run">Rodar</button>
+              </div>
+              <div class="card status">
+                <div class="status-title"><span class="spin" aria-hidden="true" hidden></span><span data-title>Todas as capturas feitas · 4 de 4</span></div>
+                <div class="track" aria-hidden="true"><div style="width: 100%"></div></div>
+                <ol class="stages"><li class="done">Detectar</li><li class="done">Copiar</li><li class="done">Pub get</li><li class="done">Fontes</li><li class="done">Gerar</li><li class="done">Compilar</li><li class="done">Capturar</li><li class="done">Relatório</li><li class="done">Compor</li></ol>
+              </div>
+              <div class="card" data-grid>
+                <div class="tabs">
+                <button type="button" data-view="captures" aria-pressed="false">Capturas</button>
+                <button type="button" data-view="images" aria-pressed="true">Imagens da loja</button>
+                </div>
+                <div class="cells">
+                  <button type="button" class="cell done" aria-label="iPhone 6.9″, en-US, Pronta">
+                    <span class="cell-head">iPhone 6.9″ <span class="mono">en-US</span></span>
+                    <svg viewBox="0 0 276 596" aria-hidden="true"><use href="#art-en"/></svg>
+                    <span class="cell-state">Pronta</span>
+                  </button>
+                  <button type="button" class="cell done" aria-label="iPhone 6.9″, pt-BR, Pronta">
+                    <span class="cell-head">iPhone 6.9″ <span class="mono">pt-BR</span></span>
+                    <svg viewBox="0 0 276 596" aria-hidden="true"><use href="#art-pt"/></svg>
+                    <span class="cell-state">Pronta</span>
+                  </button>
+                  <button type="button" class="cell done" aria-label="Android, en-US, Pronta">
+                    <span class="cell-head">Android <span class="mono">en-US</span></span>
+                    <svg viewBox="0 0 276 596" aria-hidden="true"><use href="#art-en"/></svg>
+                    <span class="cell-state">Pronta</span>
+                  </button>
+                  <button type="button" class="cell done" aria-label="Android, pt-BR, Pronta">
+                    <span class="cell-head">Android <span class="mono">pt-BR</span></span>
+                    <svg viewBox="0 0 276 596" aria-hidden="true"><use href="#art-pt"/></svg>
+                    <span class="cell-state">Pronta</span>
+                  </button>
+                </div>
+              </div>
+              <div class="card detail" hidden>
+                <svg viewBox="0 0 276 596" aria-hidden="true"><use href="#art-pt"/></svg>
+                <div class="detail-info">
+                  <button type="button" class="back">Voltar</button>
+                  <div class="detail-name"></div>
+                  <dl>
+                    <dt>Aparelho</dt><dd data-device></dd>
+                    <dt>Idioma</dt><dd data-tag></dd>
+                    <dt>Tamanho</dt><dd data-size></dd>
+                    <dt>Verificações</dt><dd class="passed">Tudo certo</dd>
+                  </dl>
+                  <div class="tabs">
+                <button type="button" data-view="captures" aria-pressed="false">Capturas</button>
+                <button type="button" data-view="images" aria-pressed="true">Imagens da loja</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="log" aria-hidden="true"></div>
+            <svg class="cursor" style="display: none" width="24" height="28" viewBox="0 0 24 28" aria-hidden="true"><path d="M3 2V22L8.5 17L12 25L16 23.5L12.5 15.5H20Z" fill="#17121F" stroke="#FFF" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+      </div>
+      <div class="demo-note"><p>Experimente aqui, com dados de exemplo: aperte Rodar ou abra uma imagem pronta.</p><button type="button" data-pause>Pausar</button></div>
+    </section>
+    <script type="application/json" id="demo-strings">{"idle": "Pronto para rodar · 4 capturas", "preparing": "Preparando", "capturing": "Capturando · {n} de 4", "report": "Relatório", "composing": "Compondo as imagens · {n} de 4", "done": "Todas as capturas feitas · 4 de 4", "run": "Rodar", "stop": "Parar", "running": "rodando", "ready": "pronto", "allDone": "tudo feito", "queued": "Na fila", "capturingNow": "Capturando", "captured": "Feita", "imageReady": "Pronta", "pause": "Pausar", "play": "Continuar"}</script>
+
+    <section class="how wrap" id="how">
+      <h2>Do rascunho à página da loja</h2>
+      <ol class="steps">
+        <li>
+          <div class="draft">
+            <svg viewBox="0 0 304 624" aria-hidden="true"><use href="#ghost"/></svg>
+            <dl>
+              <div><dt>Rota</dt><dd class="mono">/plants</dd></div>
+              <div><dt>Dados de demonstração</dt><dd class="mono">demo.json</dd></div>
+              <div><dt>Precisa aparecer</dt><dd>Minhas plantas, Manjericão, Nesta semana</dd></div>
+            </dl>
+          </div>
+          <div><h3>1. Descreva a tela</h3><p>Escolha a rota, os dados de demonstração e o que precisa aparecer. Você escreve uma vez, e fica no seu repositório.</p></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 304 624" role="img" aria-label="Tela do app capturada"><use href="#phone-pt"/></svg>
+          <div><h3>2. Capture</h3><p>Seus widgets de verdade são renderizados em cada idioma, tema e aparelho. Sem abrir simulador, sem navegar tela por tela.</p></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 276 596" role="img" aria-label="Imagem pronta para a loja"><use href="#art-pt"/></svg>
+          <div><h3>3. Receba a imagem da loja</h3><p>Sua legenda, suas cores e sua fonte entram em volta da captura, no tamanho que a loja pede.</p></div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="get" id="get">
+      <div class="get-in wrap">
+        <div class="get-text">
+          <h2>Uma execução, todos os tamanhos</h2>
+          <table class="sizes">
+            <thead><tr><th scope="col">Imagem</th><th scope="col">Loja</th><th scope="col">Pixels</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">iPhone 6.9″</th><td>App Store</td><td>1320 × 2868</td></tr>
+              <tr><th scope="row">iPhone 6.3″</th><td>App Store</td><td>1206 × 2622</td></tr>
+              <tr><th scope="row">Header</th><td>App Store</td><td>3840 × 1646</td></tr>
+              <tr><th scope="row">Busca</th><td>App Store</td><td>3840 × 2560</td></tr>
+              <tr><th scope="row">Header e busca em uma só</th><td>App Store</td><td>5244 × 2950</td></tr>
+              <tr><th scope="row">Celular Android</th><td>Google Play</td><td>1080 × 1920</td></tr>
+              <tr><th scope="row">Feature graphic</th><td>Google Play</td><td>1024 × 500</td></tr>
+            </tbody>
+          </table>
+          <p>Ligue só as imagens de que você precisa. Todas saem da mesma execução, e uma mudança no app chega a cada uma delas.</p>
+        </div>
+        <div class="get-art">
+          <svg viewBox="0 0 640 274" role="img" aria-label="App Store: Header"><use href="#wide-pt"/></svg>
+          <svg viewBox="0 0 276 596" role="img" aria-label="Imagem pronta para a loja, English"><use href="#art-en"/></svg>
+          <svg viewBox="0 0 276 596" role="img" aria-label="Imagem pronta para a loja, Português"><use href="#art-pt"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="change wrap">
+      <div class="compare">
+        <div class="compare-phone">
+          <div class="compare-side"><svg viewBox="0 0 276 596" aria-hidden="true"><use href="#scr-pt"/></svg></div>
+          <div class="compare-side old"><svg viewBox="0 0 276 596" aria-hidden="true"><use href="#old-pt"/></svg></div>
+          <input type="range" min="0" max="100" value="50" autocomplete="off" aria-label="Comparar antes e depois">
+          <div class="compare-line" aria-hidden="true"><span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5B2DB8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7L4 12L9 17M15 7L20 12L15 17"/></svg></span></div>
+        </div>
+        <div class="compare-labels"><span>Antes</span><span>Depois</span></div>
+      </div>
+      <div class="change-text">
+        <h2>Mudou uma tela? Rode de novo</h2>
+        <p>Compare cada imagem nova com a anterior. Se uma legenda não cabe, uma fonte não carregou ou uma tela ficou sem dados, você vê qual imagem, por que aconteceu e o que fazer.</p>
+        <div class="card problem">
+          <h3>A legenda não cabe</h3>
+          <p>Português, iPhone 6,3&quot;. Ela ocupa 4 linhas, e o layout aceita 3. Encurte a legenda desta tela em <code>store/pt-BR.yaml</code>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="own wrap">
+      <h2>O código do seu app nunca é editado</h2>
+      <dl class="points">
+        <div><dt>Nada no seu pubspec</dt><dd>As capturas rodam numa cópia do projeto, e o seu app não ganha nenhuma dependência.</dd></div>
+        <div><dt>Uma pasta só</dt><dd>Telas, legendas e dados de demonstração ficam em <code>.faruvo/</code>. Versione ou ignore, você decide.</dd></div>
+        <div><dt>Telas de verdade</dt><dd>Cada imagem mostra os seus próprios widgets. Nada é gerado por IA.</dd></div>
+      </dl>
+    </section>
+
+    <section class="beta" id="beta">
+      <div class="beta-in wrap">
+        <div class="beta-call">
+          <h2>Entre no Beta</h2>
+          <div class="actions">
+            <a class="btn btn-main" href="mailto:beta@faruvo.app?subject=Acesso%20ao%20Beta%20do%20faruvo&amp;body=Meu%20app%20%28nome%20ou%20link%20da%20loja%29%3A%0AVers%C3%A3o%20do%20Flutter%3A%0ABackend%20%28Supabase%2C%20Firebase%2C%20API%20pr%C3%B3pria%2C%20nenhum%29%3A%0AIdiomas%20do%20app%3A%0AQuando%20gostaria%20de%20come%C3%A7ar%3A%0AResponder%20em%20%28portugu%C3%AAs%2C%20ingl%C3%AAs%2C%20espanhol%29%3A">Pedir acesso ao Beta</a>
+            <a class="btn btn-plain" href="https://github.com/fabiano-barrtdev/faruvo-releases/releases/latest/download/Faruvo-macos-arm64.dmg">Baixar para Mac</a>
+          </div>
+          <p>O acesso é liberado em grupos pequenos, e a resposta pode levar alguns dias.</p>
+        </div>
+        <ol>
+          <li><h3>1. Escreva para beta@faruvo.app</h3><p>Conte sobre o seu app e quando gostaria de começar.</p></li>
+          <li><h3>2. Receba a licença por e-mail</h3><p>Ela vale 14 dias a partir da emissão, então peça quando puder testar.</p></li>
+          <li><h3>3. Baixe, cole a licença e rode</h3><p>Mande o seu feedback e ganhe mais 14 dias.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="faq wrap" id="questions">
+      <h2>Perguntas</h2>
+      <div class="faq-list">
+          <div>
+            <h3>Do que eu preciso?</h3>
+            <p class="muted">Um Mac com Apple Silicon e macOS 26 ou mais novo, e um projeto Flutter na versão 3.47 ou mais nova.</p>
+          </div>
+          <div>
+            <h3>Vai funcionar com o meu app?</h3>
+            <p class="muted">Já existe suporte pronto para go_router, easy_localization e Supabase. Outras combinações também funcionam, com mais coisa para escrever à mão.</p>
+          </div>
+          <div>
+            <h3>Preciso de simulador ou de um celular?</h3>
+            <p class="muted">Não. As telas são renderizadas pelo próprio Flutter, no seu Mac.</p>
+          </div>
+          <div>
+            <h3>Ele envia para as lojas?</h3>
+            <p class="muted">Ainda não. Você salva as imagens numa pasta e faz o envio.</p>
+          </div>
+          <div>
+            <h3>O que acontece quando a licença vence?</h3>
+            <p class="muted">Novas execuções param. Você ainda abre o app, vê as imagens e exporta as que já tem.</p>
+          </div>
+          <div>
+            <h3>E Swift, Kotlin ou React Native?</h3>
+            <p class="muted">Por enquanto, só Flutter. E o app também roda só no macOS por enquanto.</p>
+          </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot-in wrap">
+      <a class="logo" href="#top"><img src="../assets/icon.svg" alt="" width="38" height="38">faruvo</a>
+      <a href="mailto:beta@faruvo.app">beta@faruvo.app</a>
+      <a href="https://github.com/fabiano-barrtdev/faruvo-releases/releases">Versões</a>
+      <a href="https://github.com/fabiano-barrtdev/faruvo-releases/releases/latest/download/Faruvo-macos-arm64.dmg.sha256">Checksum SHA-256</a>
+    </div>
+  </footer>
+</body>
+</html>

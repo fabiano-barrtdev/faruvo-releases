@@ -3,6 +3,19 @@
   <channel>
     <title>Updates</title>
     <item>
+      <title>Version 0.2.2</title>
+      <sparkle:version>202</sparkle:version>
+      <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <pubDate>Wed, 23 Dec 2026 20:29:20 +0000</pubDate>
+      <description sparkle:format="markdown"><![CDATA[# Version 0.2.2
+
+- **Requires macOS 26 or newer** (Apple Silicon). Macs on an older macOS will not be offered this update and stay on 0.2.1.
+- The App Store header and search art now put your brand in the middle and the screens on the sides. The first two ids of `header.scenarios` go in the middle, next to the brand.
+- Amounts shown in your app's screens (a price in a shopping list, for example) no longer raise a warning on that art; you get an info instead.]]></description>
+      <enclosure url="https://github.com/fabiano-barrtdev/faruvo-releases/releases/download/v0.2.2/Faruvo-macos-arm64.zip" length="17681334" type="application/octet-stream" sparkle:edSignature="U5Lrh/Xjvdqvgg3Acf52Gw8EV9K6L4IyfSrBqBfGInmGSEF/86S9g7XF1SHJQbxxQ6v7xa/VzRTsz3KY/GIODQ=="/>
+    </item>
+    <item>
       <title>Version 0.2.1</title>
       <sparkle:version>201</sparkle:version>
       <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
